@@ -1,7 +1,6 @@
 # Open TC and USB Extension Board
 
 ![PCB](http://www.sternwartezwickau.de/img/ext/DO56t1nX4AA1tRJ.jpg)
-![PCB](https://raw.githubusercontent.com/robbeh81/T-962-improvements/master/Extension_Board/pcb.JPG)
 
 # Parts List (BOM) for the Extension Board:
 
